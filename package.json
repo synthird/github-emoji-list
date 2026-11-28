@@ -2,11 +2,11 @@
   "name": "github-emoji-list",
   "version": "1.0.0",
   "description": "Getting a list of GitHub markdown emojis using the GitHub API.",
-  "main": "server.js",
+  "main": "api/index.js",
   "type": "module",
   "scripts": {
-    "start": "node server",
-    "dev": "node --env-file=.env server"
+    "start": "node api/index.js",
+    "dev": "node --env-file=.env api/index.js"
   },
   "keywords": ["GitHub", "Emoji", "README", "Cheatsheet"],
   "author": "Synthird",
