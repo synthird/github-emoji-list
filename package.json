@@ -5,7 +5,7 @@
   "main": "api/index.js",
   "type": "module",
   "scripts": {
-    "start": "node api/index.js",
+    "start": "node --env-file=.env api/index.js",
     "dev": "node --env-file=.env api/index.js"
   },
   "keywords": ["GitHub", "Emoji", "README", "Cheatsheet"],
